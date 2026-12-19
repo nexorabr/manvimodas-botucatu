@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>ManVi Modas · Roupas e Acessórios em Botucatu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Damion&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#E6197F;--tq:#17B8C9;--gold:#F3D65B;--ink:#1a1418;--cream:#fff4f8;--pad:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Lexend,sans-serif;color:var(--ink);background:var(--cream);line-height:1.5;padding-bottom:84px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.onca{background-color:var(--gold);background-image:radial-gradient(ellipse 14px 10px at 20px 18px,#2b1a10 0 55%,transparent 58%),radial-gradient(ellipse 11px 8px at 52px 46px,#2b1a10 0 55%,transparent 58%),radial-gradient(ellipse 9px 12px at 10px 52px,#2b1a10 0 55%,transparent 58%);background-size:64px 64px}
+section{padding:56px var(--pad)}
+.wrap{max-width:1100px;margin:0 auto}
+h1,h2,h3{font-family:"Bagel Fat One",sans-serif;font-weight:400;line-height:1.05}
+h2{font-size:clamp(34px,8vw,60px)}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:600;padding:15px 22px;border-radius:6px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.btn.pk{background:var(--pink);color:#fff}
+/* topo */
+.top{background:var(--pink);color:#fff;padding:0;position:relative}
+.stripe{height:26px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.hero .ph{background:var(--tq)}
+.hero .ph img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero .tx{padding:34px var(--pad) 44px}
+.mark{font-family:Damion,cursive;font-size:30px;color:var(--gold)}
+.hero h1{font-size:clamp(40px,11vw,84px);margin:6px 0 14px}
+.hero p{max-width:480px;margin-bottom:24px;font-size:17px}
+.crown{display:inline-block;width:30px;vertical-align:-4px}
+/* passarela */
+.pas{background:var(--ink);color:#fff}
+.pas h2{color:var(--gold);margin-bottom:8px}
+.pas .sub{opacity:.8;margin-bottom:28px;max-width:520px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;color:var(--ink);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;border-bottom:8px solid var(--c)}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.card div{padding:12px 12px 14px;display:flex;flex-direction:column;gap:10px;flex:1;justify-content:space-between}
+.card h3{font-size:20px}
+.card a{font-size:14px;font-weight:600;background:var(--c);color:#fff;padding:10px;text-align:center;border-radius:5px}
+.card.y a{color:var(--ink)}
+/* looks */
+.looks{background:var(--tq);color:var(--ink)}
+.looks h2{color:#fff;margin-bottom:24px;text-shadow:3px 3px 0 var(--ink)}
+.lk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.lk figure.w{grid-column:1/-1}.lk figure.w img{aspect-ratio:4/3;object-position:center}.lk figure{background:#fff;padding:10px 10px 14px;border:3px solid var(--ink);border-radius:6px}
+.lk img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.lk figcaption{font-family:Damion,cursive;font-size:26px;margin-top:8px;color:var(--pink)}
+/* loja */
+.loja .wrap{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}
+.loja img{width:100%;border:4px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--pink)}
+.loja p{margin:14px 0;max-width:520px}
+.nota{display:inline-block;background:var(--gold);border:3px solid var(--ink);border-radius:6px;padding:6px 12px;font-weight:600}
+/* como pedir */
+.como{background:var(--pink);color:#fff}
+.como h2{margin-bottom:22px}
+.steps{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);counter-reset:s}
+.steps div{background:#fff;color:var(--ink);padding:18px 18px 18px 68px;border-radius:8px;position:relative}
+.steps div:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:12px;font-family:"Bagel Fat One";font-size:38px;color:var(--pink)}
+.steps b{display:block}
+.end{background:var(--ink);color:#fff;text-align:center}
+.end h2{color:var(--gold);margin-bottom:12px}
+.end p{margin-bottom:22px}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s;text-align:center}
+.fix.on{transform:none}
+.fix a{display:block;background:var(--pink);color:#fff;font-weight:600;padding:16px;border-radius:8px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+@media(min-width:760px){
+ body{padding-bottom:0}.fix{display:none}
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:560px}
+ .hero .ph{order:2}.hero .ph img{height:100%;aspect-ratio:auto}
+ .hero .tx{align-self:center;padding:56px 48px}
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .lk{grid-template-columns:repeat(2,minmax(0,1fr))}.lk figure.w{grid-column:auto}
+ .loja .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:48px}
+ .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+ section{padding:72px 40px}
+}
+@media(prefers-reduced-motion:reduce){.fix{transition:none}}
+</style><link rel="stylesheet" href="kit.css"><style>.kx,.kx *{box-sizing:border-box}.kx{position:relative;font-family:Lexend, sans-serif;font-size:16px;line-height:1.55;text-align:left;width:100vw;margin:0 0 0 calc(50% - 50vw);max-width:none;grid-column:1/-1}html,body{overflow-x:clip}
+.kx-b{padding:clamp(68px,9vw,128px) clamp(20px,11.81vw,170px);margin:0}@media(min-width:1500px){.kx-b{padding-left:calc(50vw - 550px);padding-right:calc(50vw - 550px)}}
+.kx h2{font-family:"Bagel Fat One", sans-serif;font-weight:400;font-style:normal;text-transform:none;font-size:clamp(34px,4.17vw,60px);line-height:1.1;margin:0 0 clamp(28px,4vw,52px);padding:0;color:inherit;text-align:left;text-wrap:balance;max-width:none;background:none;border:0}
+.kx p{margin:0;max-width:36em;color:inherit;font-size:inherit;opacity:1;text-align:left}.kx-e{background:rgb(26,20,24);color:rgb(255,244,248)}.kx-m{background:rgb(243,214,91);color:rgb(26,20,24)}.kx-q{background:rgb(255,244,248);color:rgb(26,20,24)}
+.kx-d{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(36px,4vw,60px) 32px}.kx figure{margin:0;padding:18px 0 0;border-top:1px solid currentColor;grid-column:span 2}.kx figure:first-child{grid-column:1/-1}.kx-3 figure{grid-column:span 3}.kx-2 figure{grid-column:1/-1}
+.kx blockquote{margin:0;padding:0;border:0;font-family:inherit;font-size:1.12em;line-height:1.45;color:inherit;font-style:normal;background:none}.kx figure:first-child blockquote{font-size:clamp(25px,3.1vw,44px);line-height:1.22;max-width:24em;text-wrap:balance}.kx figcaption{margin-top:14px;font-size:15px;font-weight:600;color:inherit}
+.kx-m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start}.kx form{background:#fff;color:rgb(24,20,20);padding:clamp(20px,3vw,40px);display:grid;gap:12px;margin:0;width:100%;max-width:none;border:0;border-radius:0;box-shadow:none}
+.kx fieldset{border:0;padding:0;margin:0;min-width:0}.kx legend,.kx .kx-l{font-weight:600;padding:0;font-size:16px;margin:0;display:block;min-height:0;color:inherit}.kx-o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 6px}
+.kx .kx-o label{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;margin:0;border:1px solid rgb(24,20,20);line-height:1.2;font-size:16px;color:rgb(24,20,20);background:#fff;font-weight:400}.kx .kx-o label:has(:checked){background:rgb(26,20,24);color:rgb(255,244,248);border-color:rgb(26,20,24)}.kx-o label:has(:focus-visible){outline:3px solid;outline-offset:2px}
+.kx input[type=text]{font-family:inherit;border:1px solid rgb(24,20,20);border-radius:0;padding:8px 12px;background:#fff;color:rgb(24,20,20);margin:0}.kx input::placeholder{color:rgb(105,98,98)}.kx [data-msg]{border-left:3px solid rgb(26,20,24);padding-left:14px;min-height:4.7em}
+.kx a.kx-a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;background:rgb(26,20,24);color:rgb(255,244,248);font-weight:600;text-decoration:none;border:0;border-radius:6px;width:100%;text-align:center}
+.kx-q{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(48px,7vw,110px);align-items:start}.kx details{border:0;border-bottom:1px solid currentColor;padding:0;margin:0;background:none}.kx summary{font-weight:600;font-size:1.1em;padding:14px 0;line-height:1.3;color:inherit}.kx details p{padding:0 36px 20px 0}
+.kx table{width:100%;border-collapse:collapse;font-size:inherit;color:inherit}.kx th,.kx td{text-align:left;font-weight:400;padding:12px 0;border:0;border-bottom:1px solid currentColor;background:none;color:inherit}.kx td{text-align:right}.kx .kx-f{opacity:.72}
+@media(max-width:800px){.kx-m,.kx-q,.kx-d{grid-template-columns:minmax(0,1fr)}.kx figure,.kx figure:first-child{grid-column:1/-1}}</style></head><body>
+<header class="top">
+ <div class="stripe onca"></div>
+ <div class="hero">
+  <div class="tx">
+   <div class="mark">ManVi Modas</div>
+   <h1>Moda com cor, do jeito pop.</h1>
+   <p>Roupas e acessórios femininos em Botucatu. Escolha a peça aqui e peça direto no WhatsApp.</p>
+   <a class="btn" href="https://wa.me/5514997468509?text=Oi!%20Vim%20pelo%20site%20da%20ManVi%20Modas%20e%20quero%20ver%20as%20pe%C3%A7as." >Chamar no WhatsApp</a>
+  </div>
+  <div class="ph"><img src="img/fachada.jpg" alt="Fachada da ManVi Modas, pink e turquesa" width="1079" height="608"></div>
+ </div>
+ <div class="stripe onca"></div>
+</header>
+
+<section class="pas" id="pecas"><div class="wrap">
+ <h2>Passarela de cores</h2>
+ <p class="sub">Toque na peça que gostou e a gente já abre a conversa com ela.</p>
+ <div class="grid">
+  <div class="card" style="--c:#17B8C9"><img src="img/verde-saia.jpg" alt="Cropped verde com saia midi" loading="lazy" width="530" height="1315"><div><h3>Verde</h3><a href="https://wa.me/5514997468509?text=Oi!%20Quero%20ver%20as%20pe%C3%A7as%20verdes%20da%20ManVi." >Pedir pelo Zap</a></div></div>
+  <div class="card" style="--c:#E6197F"><img src="img/blusa-roxa.jpg" alt="Blusa magenta de manga bufante com saia preta" loading="lazy" width="560" height="1393"><div><h3>Magenta</h3><a href="https://wa.me/5514997468509?text=Oi!%20Quero%20ver%20a%20blusa%20magenta%20com%20saia%20preta." >Pedir pelo Zap</a></div></div>
+  <div class="card" style="--c:#1a1418"><img src="img/body-renda.jpg" alt="Body preto de renda" loading="lazy" width="510" height="1043"><div><h3>Preto de renda</h3><a href="https://wa.me/5514997468509?text=Oi!%20Quero%20ver%20o%20body%20de%20renda%20preto." >Pedir pelo Zap</a></div></div>
+  <div class="card y" style="--c:#F3D65B"><img src="img/calca-onca.jpg" alt="Calça pantalona de oncinha" loading="lazy" width="500" height="720"><div><h3>Oncinha</h3><a href="https://wa.me/5514997468509?text=Oi!%20Quero%20ver%20as%20pe%C3%A7as%20de%20oncinha." >Pedir pelo Zap</a></div></div>
+  <div class="card" style="--c:#17B8C9"><img src="img/verde-short.jpg" alt="Cropped verde com short" loading="lazy" width="480" height="1315"><div><h3>Conjuntinho verde</h3><a href="https://wa.me/5514997468509?text=Oi!%20Quero%20ver%20o%20conjunto%20verde%20com%20short." >Pedir pelo Zap</a></div></div>
+  <div class="card" style="--c:#E6197F"><img src="img/vestido-onca.jpg" alt="Vestido estampado rosa" loading="lazy" width="430" height="820"><div><h3>Vestido estampado</h3><a href="https://wa.me/5514997468509?text=Oi!%20Quero%20ver%20o%20vestido%20estampado." >Pedir pelo Zap</a></div></div>
+  <div class="card" style="--c:#1a1418"><img src="img/corset.jpg" alt="Corset e saia pretos" loading="lazy" width="550" height="1543"><div><h3>Corset preto</h3><a href="https://wa.me/5514997468509?text=Oi!%20Quero%20ver%20o%20corset%20preto." >Pedir pelo Zap</a></div></div>
+  <div class="card" style="--c:#E6197F"><img src="img/calca-preta.jpg" alt="Calça preta pantalona" loading="lazy" width="500" height="700"><div><h3>Pantalona preta</h3><a href="https://wa.me/5514997468509?text=Oi!%20Quero%20ver%20a%20pantalona%20preta." >Pedir pelo Zap</a></div></div>
+ </div>
+</div></section>
+
+<section class="looks"><div class="wrap">
+ <h2>Looks da vitrine</h2>
+ <div class="lk">
+  <figure class="w"><img src="img/trio-verde.jpg" alt="Trio de looks verdes na vitrine" loading="lazy" width="1400" height="1315"><figcaption>Verde que chama</figcaption></figure>
+  <figure class="w"><img src="img/trio-preto.jpg" alt="Looks pretos e magenta na vitrine" loading="lazy" width="1400" height="1543"><figcaption>Preto, magenta e brilho</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="loja"><div class="wrap">
+ <img src="img/logo.jpg" alt="Logo ManVi Modas com coroa" width="1400" height="518" loading="lazy">
+ <div>
+  <h2>A casa pink da Flamboyant</h2>
+  <p>A ManVi Modas é aquela fachada pink e turquesa do Jardim Flamboyant, com roupas e acessórios para você montar o look.</p>
+  <span class="nota">Nota 4,7 no Google · 82 avaliações</span>
+ </div>
+</div></section>
+
+<section class="como"><div class="wrap">
+ <h2>Como pedir</h2>
+ <div class="steps">
+  <div><b>Escolha a peça</b>Toque em "Pedir pelo Zap" na que você gostou.</div>
+  <div><b>Fale com a loja</b>A conversa abre no WhatsApp da ManVi com a peça já escrita.</div>
+  <div><b>Combine os detalhes</b>Tamanhos, valores e retirada a gente passa na conversa.</div>
+ </div>
+</div></section>
+
+<!--kx--><div class="kx"><div class="kx-b kx-e"><h2>Quem já veio conta</h2><div class="kx-d kx-4"><figure data-entra=sobe><blockquote>Roupas lindas, atendimento excelente, minha loja favorita</blockquote><figcaption>Gabriela R., no Google</figcaption></figure><figure><blockquote>Eu amo essa loja, look incríveis só encontro roupa Plus size na ManVi</blockquote><figcaption>Caroline F., no Google</figcaption></figure><figure><blockquote>Loja com produtos de boa qualidade, e preço bom.. Atendimento bom principalmente da funcionária Luana!</blockquote><figcaption>Izabela C., no Google</figcaption></figure><figure><blockquote>Ah loja è perfeita,as roupa com ótima qualidade, funcionárias são simpáticas e educadas!! Eu indico bastante!!!!</blockquote><figcaption>Raíssa R., no Google</figcaption></figure></div></div><div class="kx-b kx-m"><div><h2>Diga o que você procura</h2><p>Marque o que você quer. A mensagem se escreve sozinha e você só envia.</p></div><form data-pedido="5514997468509" data-oi="Oi! Vim pelo site e quero" data-verbo="ver" data-vazio="ver o que tem na loja" data-fim="Pode me mandar fotos e valores?"><fieldset><legend>O que você quer?</legend><div class="kx-o"><label><input type="checkbox" value="verde" checked>Verde</label><label><input type="checkbox" value="magenta">Magenta</label><label><input type="checkbox" value="preto de renda">Preto de renda</label><label><input type="checkbox" value="oncinha">Oncinha</label><label><input type="checkbox" value="conjuntinho verde">Conjuntinho verde</label><label><input type="checkbox" value="vestido estampado">Vestido estampado</label></div></fieldset><label class="kx-l" for="kxd">Algum detalhe? (opcional)</label><input id="kxd" type="text" maxlength="160" placeholder="Tamanho, cor ou ocasião" autocomplete="off"><p class="kx-l">Sua mensagem</p><p data-msg aria-live="polite">Oi! Vim pelo site e quero ver o que tem na loja.</p><a class="kx-a" data-btn data-envia href="https://wa.me/5514997468509?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20ver%20o%20que%20tem%20na%20loja." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div><div class="kx-b kx-q"><div><h2>Antes de vir</h2><div><details open><summary>Como eu compro?</summary><p>Escolha o que você quer aqui no site. O WhatsApp abre com a mensagem pronta e você só envia.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, junto com o que tem no dia.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp: a gente responde para o seu endereço.</p></details><details><summary>Tem o meu tamanho?</summary><p>Diga o seu tamanho na conversa e a gente confere o que tem na loja.</p></details></div></div><div><h2>Horário</h2><table><tbody><tr><th scope="row">Segunda</th><td>9h às 18h</td></tr><tr><th scope="row">Terça</th><td>9h às 18h</td></tr><tr><th scope="row">Quarta</th><td>9h às 18h</td></tr><tr><th scope="row">Quinta</th><td>9h às 18h</td></tr><tr><th scope="row">Sexta</th><td>9h às 18h</td></tr><tr><th scope="row">Sábado</th><td>9h às 17h</td></tr><tr class=kx-f><th scope="row">Domingo</th><td>Fechado</td></tr></tbody></table></div></div></div><script>addEventListener("load",function(){var m=document.querySelector(".kx-m"),f=[].filter.call(document.querySelectorAll("a,div"),function(x){return getComputedStyle(x).position=="fixed"&&(/wa\.me/.test(x.href||"")||x.querySelector("a[href*='wa.me']"))});
+if(window.IntersectionObserver)new IntersectionObserver(function(e){f.forEach(function(x){x.style.visibility=e[0].isIntersecting?"hidden":""})}).observe(m)})</script><!--/kx--><section class="end"><div class="wrap">
+ <h2>Venha conhecer</h2>
+ <p>Av. Manoel Pinheiro Ribeiro, 164 · Jardim Flamboyant · Botucatu-SP</p>
+ <a class="btn pk" href="https://wa.me/5514997468509?text=Oi!%20Vim%20pelo%20site%20da%20ManVi%20Modas.">Chamar no WhatsApp</a>
+</div></section>
+<div class="fix" id="fx"><a href="https://wa.me/5514997468509?text=Oi!%20Vim%20pelo%20site%20da%20ManVi%20Modas.">Pedir pelo WhatsApp</a></div>
+<script>
+const fx=document.getElementById('fx');addEventListener('scroll',()=>fx.classList.toggle('on',scrollY>500),{passive:true});
+</script>
+<script src="kit.js" defer></script></body></html>
